@@ -1,9 +1,15 @@
 {
-  "name": "Node + SQL Server",
+  "name": "NP_BED_Starter",
   "dockerComposeFile": "docker-compose.yml",
 
   "service": "app",
   "forwardPorts": [ 3000 ],
 
-  "workspaceFolder": "/NP_BED_Starter"
+  "workspaceFolder": "/NP_BED_Starter",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [ "ms-mssql.mssql" ]
+    }
+  }
 }
