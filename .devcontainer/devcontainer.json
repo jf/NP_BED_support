@@ -1,6 +1,9 @@
 {
   "name": "Node + SQL Server",
   "dockerComposeFile": "docker-compose.yml",
+
   "service": "app",
-  "workspaceFolder": "/NP_BED_Starter",
+  "forwardPorts": [ 3000 ],
+
+  "workspaceFolder": "/NP_BED_Starter"
 }

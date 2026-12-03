@@ -1,6 +1,5 @@
 const dbConfig = {
-  server:   'db' ,
-  port:     1433,
+  server:   'db',
 
   user:     'sa',
   password: process.env.MSSQL_SA_PASSWORD,
@@ -12,4 +11,3 @@ const dbConfig = {
 };
 
 module.exports = dbConfig;
-
