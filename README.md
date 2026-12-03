@@ -2,6 +2,17 @@
 
 Use this to help kick-start a development environment for your class; or just use the files under `support_files/`
 
+
+## WARNING
+
+_Do NOT edit the following files unless you know what you are doing!:_
+- `.devcontainer/*`
+- `dbConfig.js` _(the values are set up correctly already)_
+- `seed_database.sh`
+- `support_files/*`
+- `test_db_connection.js`
+
+
 ## Usage
 
 ### Kick-start Development environment
