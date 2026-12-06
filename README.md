@@ -23,9 +23,9 @@ This repo provides a way for you to kick-start your development environment, _wi
 <sup>1</sup> Depending on which option you pick: you can choose to use [GitHub Codespaces](https://github.com/features/codespaces) (in which case you don't really need to install anything); **OR** choose to use the VS Code you have already on your system (make sure you install the [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)! as well as a Docker engine ([Docker Desktop](https://www.docker.com/products/docker-desktop/) will work just fine)). _In both cases, an independent, **isolated**, behind-the-scenes (based on a technology called [containerization](https://cloud.google.com/discover/what-is-containerization)) SQL Server is set up and configured for you. **No management issues; no login issues.**_
 
 Whichever option you choose, your first steps are the same after you get access to the VS Code terminal:
-1. seed the database: run `/NP_BED_Starter/seed_database.sh` at the terminal
+1. create the `NPBookstore` database, and seed it with initial seed data: run `/NP_BED_Starter/seed_database.sh` at the terminal
 1. install dependencies to the `node_modules/` folder: run `npm install` at the terminal
-1. test that your database is connected up properly: `node test_db_connection.js`
+1. test that it is possible to connect to the database from code: `node test_db_connection.js`
 
 
 ### `support_files/*`

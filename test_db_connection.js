@@ -14,7 +14,8 @@ async function testConnection() {
     `);
     console.log('Connected:', result.recordset);
   } catch (err) {
-    console.error('Connection failed:', err);
+    console.error(`\nUnable to connect to database \`${ dbConfig.database }\` at server \`${ dbConfig.server }\` port ${ dbConfig.port }. This is the error message:\n`);
+    console.error(err);
     process.exitCode = 1;
   } finally {
     if (connection) {
