@@ -47,13 +47,13 @@ Whichever option you choose (see [Options (pick ONE!)](#options-pick-one)), your
 
 How you connect will depend on [whether you are using the GitHub Codespaces, or "VS Code on your system" option](#options-pick-one).
 
-_IF you're using GitHub Codespaces_: in order for you to be able to use a HTTP client (like Postman) to test your app, your app will need to be publicly-accessible over the internet. This repo is already configured for that; see the Ports tab for the hostname to use to reach your app. If you would like to connect to your database (to run SQL queries, for example), you will need to use the SQL Server VS Code extension that's already installed in your codespace (see `dbConfig.js` for the info you will need to set up the connection). This database will NOT be publicly-accessible over the internet for security reasons.
+_IF you're using GitHub Codespaces_: in order for you to be able to use a HTTP client (like Postman) to test your app, your app will need to be publicly-accessible over the internet. This repo is already configured for that; see the Ports tab (beside the `Terminal` tab) for the hostname to use to reach your app. If you would like to connect to your database (to run SQL queries, for example), you will need to use the SQL Server VS Code extension that's already installed in your codespace (see `dbConfig.js` for the info you will need to set up the connection). This database will NOT be publicly-accessible over the internet for security reasons.
 
 _IF you're using VS Code as installed on your system_: your app will be accessible at http://localhost:3000, and your database at localhost, port **14330** (_YES, that's NOT A TYPO._ It <ins>**_is_**</ins> **14330**, in order to prevent any conflicts with any already-existing SQL Server instance on your local machine).
 
 
 
-## `support_files/*`
+## support_files/*
 
 `support_files/` contains a number of support files:
 - `NPBookstore_Setup.sql`: SQL file used by `/NP_BED_Starter/seed_database.sh` to (re)create the `NPBookstore` database, and (re)seed it with initial seed data
