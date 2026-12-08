@@ -6,7 +6,7 @@
   "forwardPorts": [ 3000 ],
 
   "features": { "ghcr.io/devcontainers/features/github-cli:1": {} },
-  "postAttachCommand": "./expose_app_in_codespace.sh",
+  "postStartCommand": ".devcontainer/expose_app_in_codespace.sh",
 
   "workspaceFolder": "/NP_BED_Starter",
 
