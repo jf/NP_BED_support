@@ -5,12 +5,13 @@ Use this to help kick-start a development environment for your class; or just us
 
 ## WARNING
 
-_Do NOT edit the following files unless you know what you are doing!:_
-- `.devcontainer/*`
-- `dbConfig.js` _(the values are set up correctly already)_
-- `seed_database.sh`
-- `support_files/*`
-- `test_db_connection.js`
+> [!WARNING]
+> _Do NOT edit the following files unless you know what you are doing!:_
+> - `.devcontainer/*`
+> - `dbConfig.js` _(the values are set up correctly already)_
+> - `seed_database.sh`
+> - `support_files/*`
+> - `test_db_connection.js`
 
 
 ## Table of Contents
@@ -32,11 +33,15 @@ _Do NOT edit the following files unless you know what you are doing!:_
 
 This repo provides a way for you to kick-start your development environment, _without getting bogged down too much<sup>1</sup> with local setup / SQL Server issues_.
 
+> [!NOTE]
 <sup>1</sup> Depending on which option you pick: you can choose to use a [GitHub codespace](https://github.com/features/codespaces) (an online IDE; in which case you don't really need to install anything); **OR** choose to use the VS Code you have already on your system (make sure you install the [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)! as well as a Docker engine ([Docker Desktop](https://www.docker.com/products/docker-desktop/) will work just fine)). _In both cases, an independent, **isolated**, behind-the-scenes (based on a technology called [containerization](https://cloud.google.com/discover/what-is-containerization)) SQL Server is set up and configured for you. **No management issues; no login issues.**_
 
 #### Special Note for VS Code on the Mac!
 
-If you are choosing to use VS Code as installed on your system AND you are using a Mac, you will need to start your VS Code like this from the terminal: `BUILDX_BAKE_ENTITLEMENTS_FS=0 /Applications/Visual\ Studio\ Code.app/Contents/MacOS/Code`
+If you are choosing to use VS Code as installed on your system AND you are using a Mac, you will need to start your VS Code like this from the terminal:
+```
+BUILDX_BAKE_ENTITLEMENTS_FS=0 /Applications/Visual\ Studio\ Code.app/Contents/MacOS/Code
+```
 
 
 ### Usage
